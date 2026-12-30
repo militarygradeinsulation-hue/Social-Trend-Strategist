@@ -1,0 +1,6 @@
+{
+  "name": "Social Trend Strategist",
+  "description": "Synthesize real-time trends into platform-optimized brand assets using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

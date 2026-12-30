@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Trend Strategist</title>
+    <meta name="description" content="Synthesize real-time trends into platform-optimized brand assets using AI." />
+    <meta property="og:title" content="Social Trend Strategist" />
+    <meta property="og:description" content="Synthesize real-time trends into platform-optimized brand assets using AI." />
+    <script>
+      // Suppress Vite HMR WebSocket connection errors in cloud/iframe preview where HMR is disabled or proxied
+      window.addEventListener('unhandledrejection', function (e) {
+        var reason = e && e.reason;
+        var msg = (reason && (reason.message || String(reason))) || '';
+        var stack = (reason && reason.stack) || '';
+        if (msg.indexOf('WebSocket') !== -1 || stack.indexOf('@vite/client') !== -1) {
+          e.preventDefault();
+          if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
+        }
+      });
+      window.addEventListener('error', function (e) {
+        var msg = (e && e.message) || '';
+        var filename = (e && e.filename) || '';
+        if (msg.indexOf('WebSocket') !== -1 || filename.indexOf('@vite/client') !== -1) {
+          e.preventDefault();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
